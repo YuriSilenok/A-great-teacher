@@ -1,4 +1,6 @@
-# A Great Teacher
+# A-great-teacher
+
+тг-бот лучший учитель
 
 Telegram bot application for teacher rating system.
 
@@ -10,4 +12,3 @@ Telegram bot application for teacher rating system.
 - `app/bot/` - Telegram bot implementation (Aiogram)
 - `app/bot/api/` - FastAPI REST backend
 - `app/bot/database/` - Database models and CRUD operations
-
