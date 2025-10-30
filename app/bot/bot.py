@@ -1,0 +1,2 @@
+# инициализация Dispatcher, Bot, FSM
+
